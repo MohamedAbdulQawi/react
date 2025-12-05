@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Sample Page</title>
+</head>
+
+<body style="background-color: rgb(230, 236, 245); font-family: Arial, sans-serif;">
+
+    <!-- Main Title -->
+    <h1 style="color: brown; background-color: beige; font-style: italic; text-align: center; padding: 10px;">
+        Welcome to the Sample Page
+    </h1>
+
+    <!-- Description -->
+    <p style="font-size: 16px; line-height: 1.6; width: 90%; margin: auto;">
+        This project is done to provide a simple idea of its purpose.
+        This page is a simple example of the About page, and you can edit the text as you like.
+    </p>
+
+    <!-- Menu Title -->
+    <h1 style="text-align: center; color: #a10000; margin-top: 30px;">
+        Our Menu
+    </h1>
+
+    <p style="text-align: center; font-weight: bold;">
+        To celebrate it being Friday, we've got discounts on drinks and food.
+    </p>
+
+    <!-- Image Section -->
+    <div id="img" style="text-align: center; margin-top: 20px;">
+        <img 
+            src="assets/iamges/Screenshot 2025-12-05 021414.png"
+            alt="Menu Image"
+            width="380"
+            style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.3);"
+        >
+    </div>
+
+    <!-- Video Section -->
+    <div id="video" style="text-align: center; margin-top: 30px;">
+        <video 
+            width="550"
+            controls
+            loop
+            style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.3);"
+        >
+            <source src="assets/videos/videoplayback.mp4" type="video/mp4">
+            <source src="assets/videos/videoplayback.mp4" type="video/ogg">
+        </video>
+    </div>
+
+    <!-- Opening Hours Section -->
+    <div id="opening-hours" style="text-align: center; margin-top: 40px;">
+        <table border="4" width="50%" cellpadding="6" cellspacing="4" style="margin: auto; background-color: white;">
+            <caption style="font-size: 20px; font-weight: bold; color: #333; padding: 10px;">
+                Café Opening Hours Throughout the Week
+            </caption>
+            
+            <thead style="background-color: #f7d9d9;">
+                <tr>
+                    <th>Day</th>
+                    <th>Opening Hours</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Saturday</td>
+                    <td>10:00 AM - 11:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td rowspan="3">8:00 AM - 8:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Monday</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>9:00 AM - 10:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>7:00 AM - 10:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>9:00 AM - 11:00 PM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
